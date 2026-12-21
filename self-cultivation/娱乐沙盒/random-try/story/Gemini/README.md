@@ -31,7 +31,8 @@ Gemini/
     ├── 02-snow-in-jinghua.md        # 专题二：观京华雪（22 级访学初雪与 27 级雪梦未来群像）
     ├── 03-alien-battlefield.md      # 专题三：异域战场（PVE 子游戏世界淬炼与破障）
     ├── 04-wulin-hero-king.md        # 专题四：武林世界里的侠王（鹏海读研放松与江湖快意）
-    └── 05-sovereign-subworld.md     # 专题五：主宰的子世界（分支幻梦、绝对权限与极乐之后的深思）
+    ├── 05-sovereign-subworld.md     # 专题五：主宰的子世界（分支幻梦、绝对权限与极乐之后的深思）
+    └── 06-everything-can-be-reset.md # 专题六：一切都可以被重置（94 级圣境 SI 集群与唯一性之问）
 ```
 
 ## 三、待您对齐的五项关键决策
